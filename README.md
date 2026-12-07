@@ -1,5 +1,5 @@
 # YASL
-Yet Another Settings Language
+Hello, Reader! This is YASL [Yet Another Settings Language]
 
 ## Implementations
 
