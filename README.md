@@ -5,7 +5,7 @@ Yet Another Settings Language
 
 | Language | Package | Install | Source |
 | :--- | :--- | :--- | :--- |
-| **Python** | [`yasl-lang`](https://pypi.org/project/yasl-lang/) | `pip install yasl-lang` | [py/](https://github.com/yourusername/yasl) |
+| **Python** | [`yasl-lang`](https://pypi.org/project/yasl-lang/) | `pip install yasl-lang` | [py/](https://github.com/HazelClove/yasl) |
 | **TypeScript / JavaScript** | `coming soon` | `npm install yasl-lang` | [js/](https://github.com/yourusername/yasl) |
 | **Go** | `coming soon` | `go get github.com/yourusername/yasl/go` | [go/](https://github.com/yourusername/yasl) |
 | **Rust** | `coming soon` | `cargo add yasl` | [rust/](https://github.com/yourusername/yasl) |
