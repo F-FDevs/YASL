@@ -13,7 +13,7 @@ Hello, Reader! This is YASL (Yet Another Settings Language). YASL is a storing l
 | Language | Package | Install | Time to Build | Source |
 | :--- | :--- | :--- | :--- | :--- |
 | **Python** | [`yasl-lang`](https://pypi.org/project/yasl-lang/) | `pip install yasl-lang` | **~10 days** | [py/](https://github.com/HazelClove/yasl) |
-| **TypeScript / JS** | [`yasl-lang`](https://www.npmjs.com/package/yasl-lang) | `npm install yasl-lang` | **~2 hours** | [ts/](https://github.com/HazelClove/yasl) |
+| **TypeScript / JS** | [`yasl-lang`](https://www.npmjs.com/package/yasl-lang) | `npm install yasl-lang` | **~2 days** | [ts/](https://github.com/HazelClove/yasl) |
 | **Go** | `coming soon` | `go get github.com/HazelClove/yasl/go` | *TBD* | [go/](https://github.com/HazelClove/yasl) |
 | **Rust** | `coming soon` | `cargo add yasl` | *TBD* | [rust/](https://github.com/HazelClove/yasl) |
 | **Zig** | `coming soon` | `zig fetch --save=yasl <release tarball>` | *TBD* | [zig/](https://github.com/HazelClove/yasl) |
