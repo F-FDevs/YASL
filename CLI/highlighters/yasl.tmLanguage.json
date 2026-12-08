@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "YASL",
+  "scopeName": "source.yasl",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#keys" },
+    { "include": "#values" },
+    { "include": "#anchors" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [{
+        "name": "comment.block.yasl",
+        "begin": ">>",
+        "end": "<<"
+      }]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.yasl",
+          "begin": "\"",
+          "end": "\""
+        },
+        {
+          "name": "string.quoted.single.yasl",
+          "begin": "'",
+          "end": "'"
+        },
+        {
+          "name": "string.quoted.other.yasl",
+          "begin": "`",
+          "end": "`"
+        }
+      ]
+    },
+    "keys": {
+      "patterns": [{
+        "name": "entity.name.tag.yasl",
+        "match": "^\\s*([a-zA-Z0-9_.-]+)\\s*(?=:)"
+      }]
+    },
+    "values": {
+      "patterns": [
+        {
+          "name": "constant.numeric.yasl",
+          "match": "\\b\\d+(\\.\\d+)?\\b"
+        },
+        {
+          "name": "constant.language.yasl",
+          "match": "\\b(true|false|null)\\b"
+        }
+      ]
+    },
+    "anchors": {
+      "patterns": [
+        {
+          "name": "keyword.control.anchor.yasl",
+          "match": "&[a-zA-Z0-9_]+"
+        },
+        {
+          "name": "keyword.control.reference.yasl",
+          "match": "\\*[a-zA-Z0-9_]+"
+        }
+      ]
+    }
+  }
+}
