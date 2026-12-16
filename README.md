@@ -14,7 +14,7 @@ Hello, Reader! This is YASL (Yet Another Settings Language). YASL is a storing l
 | :--- | :--- | :--- | :--- | :--- |
 | **Python** | [`yasl-lang`](https://pypi.org/project/yasl-lang/) | `pip install yasl-lang` | **~10 days** | [py/](https://github.com/F-FDevs/YASL/tree/main/Python) |
 | **TypeScript / JS** | [`yasl-lang`](https://www.npmjs.com/package/yasl-lang) | `npm install yasl-lang` | **~2 days** | [ts/](https://github.com/F-FDevs/YASL/tree/main/TypeScript) |
-| **Go** | `coming soon` | `go get github.com/HazelClove/yasl/go` | *TBD* | [go/](https://github.com/F-FDevs/yasl) |
+| **Go** | `yasl` | `go get github.com/F-FDevs/YASL/Go` | *~1 day* | [go/](https://github.com/F-FDevs/YASL/tree/main/Go) |
 | **Rust** | [`yasl`](https://crates.io/crates/yasl) | `cargo add yasl` | *~12 days* | [rust/](https://github.com/F-FDevs/YASL/tree/main/Rust) |
 | **Zig** | `coming soon` | `zig fetch --save=yasl <release tarball>` | *TBD* | [zig/](https://github.com/F-FDevs/yasl) |
 | **Java** | `Jar` | Gradle or Maven | *~5 days* | [java/](https://github.com/F-FDevs/YASL/tree/main/Java) |
