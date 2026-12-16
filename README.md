@@ -17,7 +17,7 @@ Hello, Reader! This is YASL (Yet Another Settings Language). YASL is a storing l
 | **Go** | `coming soon` | `go get github.com/HazelClove/yasl/go` | *TBD* | [go/](https://github.com/F-FDevs/yasl) |
 | **Rust** | [`yasl`](https://crates.io/crates/yasl) | `cargo add yasl` | *~12 days* | [rust/](https://github.com/F-FDevs/YASL/tree/main/Rust) |
 | **Zig** | `coming soon` | `zig fetch --save=yasl <release tarball>` | *TBD* | [zig/](https://github.com/F-FDevs/yasl) |
-| **Java** | `coming soon` | Gradle or Maven | *TBD* | [java/](https://github.com/F-FDevs/yasl) |
+| **Java** | `Jar` | Gradle or Maven | *~5 days* | [java/](https://github.com/F-FDevs/YASL/tree/main/Java) |
 
 ## Syntax
 
